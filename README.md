@@ -13,6 +13,8 @@ HermitPurple-Maltegoce is a collection of Maltego transforms for advanced data e
 
 ## Installation
 
+> **Python requirement:** Use Python 3.14 or earlier. `TelegramExplorer==0.3.0` requires `pydantic==2.4.2`, whose pinned `pydantic-core` dependency is not compatible with Python 3.15.
+
 1. Clone the repository:
    ```bash
    git clone https://github.com/CyberSecurityUP/HermitPurple-Maltegoce.git
